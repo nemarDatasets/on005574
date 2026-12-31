@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The \"Podcast\" ECoG dataset",
-  "description": "The \"Podcast\" ECoG dataset contains intracranial electrocorticography recordings from 9 participants (1,330 grid, depth, and strip electrodes) who listened to a 30-minute naturalistic story containing over 5,000 words. It provides raw data, a minimally preprocessed high-gamma version, the auditory stimulus, an aligned word-level transcript, and linguistic features ranging from acoustic properties to large language model embeddings. Tutorials replicating earlier findings are included to support research on natural language comprehension.",
-  "methods_description": "Participants undergoing intracranial monitoring listened to a 30-minute spoken story while ECoG was recorded from grid, depth, and strip electrodes. A minimally preprocessed high-gamma band version is provided, along with word-level transcripts aligned to the audio and linguistic features including LLM embeddings.",
+  "description": "The \"Podcast\" ECoG dataset contains intracranial electrocorticography recordings from 9 participants with 1,330 grid, depth, and strip electrodes while they listened to a 30-minute naturalistic story containing over 5,000 words. It provides raw data, a minimally preprocessed high-gamma version, auditory stimuli, an aligned word-level transcript, and linguistic features ranging from acoustic properties to LLM embeddings. Tutorials replicating prior findings are included to support research on natural language comprehension.",
+  "methods_description": "Participants with implanted intracranial electrodes (grid, depth, and strip) listened to a 30-minute podcast story while ECoG was recorded. A minimally preprocessed high-gamma band version is provided along with aligned word-level transcripts and linguistic features including LLM embeddings.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -26,24 +26,19 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     },
     {
-      "term": "ECoG"
-    },
-    {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "natural language comprehension"
     },
     {
-      "term": "naturalistic story listening"
+      "term": "naturalistic listening"
     },
     {
-      "term": "large language model embeddings"
+      "term": "large language models"
     },
     {
       "term": "high-gamma"
@@ -103,5 +98,5 @@
     ".wav",
     ".yml"
   ],
-  "source_hash": "54196f82014725f6421927854c800c615da4f68acff785fcab69825b24d7ece9"
+  "source_hash": "63d87aaf4ae4e3ff3c232b3c5c1012cbfe42626ed0ad7bcf679491956921a756"
 }
